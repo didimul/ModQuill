@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; img-src 'self' https://avatars.githubusercontent.com; connect-src 'self' https://api.github.com/users/didimul">
+    <link rel="stylesheet" href="./styles/global.css">
+    <link rel="stylesheet" href="./styles/header.css">
+    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="./styles/footer.css">
+    <link rel="stylesheet" href="./styles/animation.css">
+    <title>ModQuill</title>
+</head>
+<body>
+    <header class="header">
+        <div class="icon">
+            <img src="../media/quill.png" alt="[mmt-icon]">
+            <h2>ModQuill</h1>
+        </div>
+
+        <div class="right-edge">
+            <div class="change-language" id="lang">
+                <div class="language-block" id="language-block">
+                    <img src="../media/translate.svg" alt="[translat_icon]">
+                    <span id="en" data-lang="en">EN</span>
+                    <span id="ru" data-lang="ru">RU</span>
+                    <span id="es" data-lang="es">ES</span>
+                </div>
+            </div>
+
+            <button class="open-panel" id="open-panel"><img src="../media/panel-close.svg" alt="[menu-icon]"></button>
+
+            <div class="panel" id="right-panel">
+                <div class="developer" id="developer-div" title="Developer's GitHub">
+                    <div class="dev-github">
+                        <div class="avatar">
+                        <img src="" alt="[developer's_avatar]" id="pfp">
+                        </div>
+                        
+                        <div class="username">
+                            <p id="user"></p>
+                            <p id="name"></p>
+                        </div>
+                    </div>
+    
+                    <div class="open-in-new">
+                        <img src="../media/open_new.svg" alt="[open_in_new]">
+                    </div>
+                </div>
+
+                <div class="menu">
+                    <ul>
+                        <li class="line"></li>
+
+                        <div class="ul-div">
+                            <img src="../media/doc.svg" alt="[doc_icon]"><li data="docs" i18n="docs"></li>
+                        </div>
+
+                        <div class="ul-div">
+                            <img src="../media/extension.svg" alt="[about_icon]"><li data="about" i18n="about"></li>
+                        </div>
+                        
+                        <li class="line"></li>
+                    </ul>
+
+                    <div class="links">
+                        <div class="github">
+                            <img src="../media/github.svg" alt="[modquill_github]" title="ModQuill GitHub">
+                        </div>
+                        <div class="donate">
+                            <button id="donate-button" title="Donate via DALink">Donate ❤</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="main">
+        <div class="switch-translator-lang" id="switch-translator-lang-buttons">
+            <button class="lang-button" data-lang="en">English</button>
+            <span><img src="../media/arrow.svg" alt="[arrow]"></span>
+            <button class="lang-button" data-lang="ru">Russian</button>
+        </div>
+
+        <div class="mod-translated">
+            <span id="translated-mod-name"></span>
+        </div>
+        
+        <div class="progress">
+            <div class="progress-info">
+                <div class="line-info">
+                    <span i18n="progress-line" class="progress-text"></span>
+                    <span class="progress-text" id="progress-line">0/0</span>
+                </div>
+                
+                <span class="progress-text" id="progress-text">0%</span>
+            </div>
+
+            <div class="custom-progress">
+                <div class="progress-bar" id="progress-bar">
+                </div>
+            </div>
+        </div>
+        
+
+        <div class="select-mods">
+            <p i18n="select-folder"></p>
+            <button class="select-mods-folder" id="select-mods-folder"><img src="../media/upload.svg" alt="[upload]"></button>
+        </div>
+        
+        <div class="translated-list" id="translated-list">
+            <template id="mod-info-template">
+                <div class="mod-info">
+                    <img src="../media/star.png" alt="">
+
+                    <div class="translated-info">
+                        <p class="modname"></p>
+                        <p class="mod-translated-info"></p>
+                    </div>
+                </div>
+            </template>
+        </div>
+    </main>
+    <footer class="footer"></footer>
+
+<script type="module" src="./scripts/init.js"></script>
+<script type="module" src="./scripts/index-script.js"></script>
+<script type="module" src="./scripts/renderer.js"></script>
+</body>
+</html>

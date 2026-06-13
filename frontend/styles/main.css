@@ -1,0 +1,142 @@
+.main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15rem;
+    gap: 1rem;
+}
+
+.switch-translator-lang {
+    display: flex;
+    flex-direction: row;
+    gap: .6rem;
+}
+
+.switch-translator-lang button:hover {
+    background-color: var(--select);
+    transition: all .3s ease-in;
+}
+
+.switch-translator-lang button {
+    border: none;
+    border-radius: .8rem;
+    padding: .6rem;
+    font-size: medium;
+    background-color: var(--elementBg);
+    color: white;
+    cursor: pointer;
+    transition: all .3s ease-in;
+}
+
+.switch-translator-lang span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mod-translated {
+    display: flex;
+    gap: .4rem;
+}
+
+.progress {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: .5rem;
+    width: 100%;
+}
+
+.progress-info {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 30%;
+}
+
+.custom-progress {
+    width: 20%;
+    background-color: #e2e8f0;
+    border-radius: 1rem;
+    overflow: hidden;
+    height: 16px;
+}
+
+.progress-bar {
+    height: 16px;
+    width: 0%;
+    background: linear-gradient(90deg, rgb(85,123,249), rgb(75,198,240));
+    color: white;
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    transition: width 0.4s ease-in-out;
+}
+
+.progress-text {
+    color: #ffffff;
+}
+
+.select-mods {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.select-mods-folder {
+    width: 15em;
+    height: 15em;
+    border: none;
+    border-radius: 4em;
+    background-color: var(--elementBg);
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+}
+
+.select-mods-folder img {
+    width: 80%;
+    height: auto;
+}
+
+.select-mods-folder:hover {
+    background-color: var(--select);
+}
+
+.translated-list {
+    margin-top: 3rem;
+    width: 95%;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(20%, 1fr));
+    justify-content: start;
+    gap: 1rem;
+}
+
+.translated-list .mod-info {
+    display: flex;
+    flex-direction: row;
+    border: 1px solid var(--borderLine);
+    border-radius: 1rem;
+    padding: 1rem;
+    background-color: var(--elementBg);
+    gap: 1rem;
+
+    img {
+        width: 3rem;
+    }
+}
+
+.translated-list .translated-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .5rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}

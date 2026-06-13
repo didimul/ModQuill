@@ -1,0 +1,16 @@
+{
+    "en": {
+        "fromLang": "en",
+        "fileName": "en_us.json"
+    },
+
+    "ru": {
+        "fromLang": "ru",
+        "fileName": "ru_ru.json"
+    },
+
+    "es": {
+        "fromLang": "es",
+        "fileName": "es_es.json"
+    }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "modquill",
+  "version": "1.0.0",
+  "description": "Minecraft mod translator",
+  "main": "main.js",
+  "devDependencies": {
+    "@electron-addons/electron-forge-maker-nsis": "^7.0.2",
+    "@electron-forge/cli": "^7.11.1",
+    "@electron-forge/maker-deb": "^7.11.1",
+    "@electron-forge/maker-rpm": "^7.11.1",
+    "@electron-forge/maker-squirrel": "^7.11.1",
+    "@electron-forge/maker-zip": "^7.11.1",
+    "@electron-forge/plugin-auto-unpack-natives": "^7.11.1",
+    "@electron-forge/plugin-fuses": "^7.11.1",
+    "@electron/fuses": "^1.8.0",
+    "electron": "^41.4.0"
+  },
+  "scripts": {
+    "dev": "electron .",
+    "start": "electron-forge start",
+    "package": "electron-forge package",
+    "make": "electron-forge make"
+  },
+  "author": "DS Apps",
+  "license": "ISC",
+  "dependencies": {
+    "edit-json-file": "^1.8.1",
+    "electron-squirrel-startup": "^1.0.1",
+    "google-translate-api-x": "^10.7.2",
+    "jszip": "^3.10.1"
+  }
+}

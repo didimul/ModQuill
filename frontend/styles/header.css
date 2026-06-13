@@ -1,0 +1,195 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid var(--borderLine);
+}
+
+.icon {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+.icon img {
+    max-width: 2.5em;
+    height: auto;
+}
+
+.open-panel {
+    display: flex;
+    align-items: center;
+    border: none;
+    width: 2em;
+    background: none;
+    cursor: pointer;
+    transition: all 1s ease-in-out;
+}
+
+.open-panel img {
+    width: 100%;
+}
+
+.panel-button-open {
+    transform: rotate(180deg);
+}
+
+.right-edge {
+    display: flex;
+    gap: 1rem;
+}
+
+.change-language {
+    display: flex;
+    justify-content: center;
+    border-radius: .5rem;
+    padding: .3rem;
+    background-color: var(--elementBg);
+}
+
+.language-block {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.language-block span {
+    border-radius: .3rem;
+    padding: .3rem;
+    cursor: pointer;
+    transition: backgroud-color .5s ease-in-out;
+}
+
+.selected-lang {
+    background-color: var(--select);
+    transition: all .5s ease-in-out;
+}
+
+.panel {
+    position: fixed;
+    right: 1rem;
+    top: 4rem;
+    border: 1px solid var(--borderLine);
+    border-radius: 15px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 16rem;
+    height: calc(100vh, -80px);
+    background-color: var(--elementBg);
+    gap: 5px;
+    transform: translateX(110%);
+    transition: all 1s ease-in-out;
+    pointer-events: none;
+}
+
+.panel-open {
+    pointer-events: all;
+    transform: translateX(0%);
+}
+
+.line {
+    margin: 8px 0;
+    border: 1px solid var(--borderLine);
+}
+
+.developer {
+    display: flex;
+    justify-content: space-between;
+    width: 16rem;
+    border-radius: .3rem;
+    padding: .3rem;
+    cursor: pointer;
+    transition: all .5s ease-in-out;
+}
+
+.developer:hover {
+    background-color: var(--select);
+}
+
+.dev-github {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dev-github img {
+    border-radius: 32px;
+    width: 32px;
+    height: auto;
+}
+
+.username p:last-child {
+    color: rgb(105, 105, 105);
+}
+
+.open-in-new {
+    display: flex;
+    align-items: start;
+}
+
+.open-in-new img {
+    width: 1rem;
+}
+
+.menu ul {
+    display: flex;
+    flex-direction: column;
+    gap: .6rem;
+}
+
+.ul-div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border-radius: 1rem;
+    width: fit-content;
+    gap: .4rem;
+    cursor: pointer;
+    transition: opacity .3s ease-in-out;
+    opacity: 0.7;
+}
+
+.ul-div:hover {
+    opacity: 1;
+}
+
+
+.links {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: .5rem;
+}
+
+.links img {
+    width: 3rem;
+    height: auto;
+    opacity: 0.7;
+    transition: opacity 0.5s ease-in-out;
+    cursor: pointer;
+}
+
+.links img:hover {
+    opacity: 1;
+}
+
+.links button {
+    border: none;
+    border-radius: 3rem;
+    width: 6rem;
+    height: 3rem;
+    background: linear-gradient(to right, #c46306, #c47b06);
+    color: white;
+    opacity: 0.7;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.links button:hover {
+    opacity: 1;
+    cursor: pointer;
+}

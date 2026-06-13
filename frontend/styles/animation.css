@@ -1,0 +1,13 @@
+@keyframes ul-div-hover {
+    0% {
+        opacity: 0.7;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        background: linear-gradient(to bottom, rgb(85,123,249), rgb(75,198,240));
+    }
+}

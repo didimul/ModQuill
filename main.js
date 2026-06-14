@@ -9,8 +9,7 @@ ipcMain.on('open-url', (event, url) => { // open url in def browser
     shell.openExternal(url);
 });
 
-ipcMain.on('lang-settings', (e, settings) => { // request language settings 
-    console.log(settings);
+ipcMain.on('lang-settings', (event, settings) => { // request language settings 
     MSG.emit('lang-settings', settings);
 });
 

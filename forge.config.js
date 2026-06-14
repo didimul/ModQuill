@@ -1,7 +1,7 @@
 const { FusesPlugin } = require('@electron-forge/plugin-fuses');
 const { FuseV1Options, FuseVersion } = require('@electron/fuses');
 
-const icon = './media/book.ico'
+const icon = './media/quill.ico'
 
 module.exports = {
   packagerConfig: {

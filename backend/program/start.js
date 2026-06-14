@@ -1,8 +1,9 @@
-const { lang } = require('./saveLang');
 const { Service } = require('./service');
 const service = new Service();
 
-lang();
+const { startSaveLangConfig } = require('./saveLang');
+startSaveLangConfig();
+
 async function startService(dirPath) {
     await service.readModsDir(dirPath);
 }

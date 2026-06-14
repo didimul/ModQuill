@@ -1,6 +1,6 @@
 {
-  "name": "modquill",
-  "version": "1.0.0",
+  "name": "ModQuill",
+  "version": "0.1.1",
   "description": "Minecraft mod translator",
   "main": "main.js",
   "devDependencies": {

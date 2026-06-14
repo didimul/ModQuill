@@ -5,7 +5,7 @@ async function dialogHandle() {
     const {canceled, filePaths} = await dialog.showOpenDialog({properties: ['openDirectory']});
 
     if (!canceled) {
-        console.log(filePaths);
+        console.log('DIALOG::FILE PATH ->', filePaths);
         startService(filePaths[0]);
     }
 }
